@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "62c25f2e1f3a05a970cf9e187f9fdb610128d10b",
+    "author": "Joash Joshua Ayo <joashjoshua789@gmail.com>",
+    "time": "2026-12-14T09:58:25Z",
+    "files": 3,
+    "merge": true,
+    "message": "Merge pull request #156 from josh45-source/feat/agents_md\n\nAdd AGENTS.md and CLAUDE.md for contributors and AI coding agents"
+  },
+  "repo": "https://github.com/ropensci/charlatan",
+  "pkg": "charlatan",
+  "time": "2026-12-14T11:39:04Z"
+}
